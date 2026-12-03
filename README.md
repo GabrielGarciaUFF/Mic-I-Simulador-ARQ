@@ -1,6 +1,6 @@
 # Simulador MIC-1
 
-Simulador da arquitetura MIC-1 com sistema de cache hierárquico. Desenvolvido como projeto acadêmico para visualização e estudo de arquitetura de computadores.
+Simulador da arquitetura MIC-1 com sistema de cache hierárquico. Desenvolvido em equipe na disciplina de Arquitetura de Computadores da Universidade Federal Fluminense (UFF).
 
 **Desenvolvedores:** Gabriel G., Iuri F., Maria Eduarda V., Marilia S., Pedro L., Yasmin M.
 
@@ -16,8 +16,8 @@ Simulador da arquitetura MIC-1 com sistema de cache hierárquico. Desenvolvido c
 ### Rodando o projeto
 
 ```bash
-git clone https://github.com/gabrielnascimentogarcia/Mic-I-Simulador-ARQ.git
-cd Simulador-Arq
+git clone https://github.com/GabrielGarciaUFF/Mic-I-Simulador-ARQ.git
+cd Mic-I-Simulador-ARQ
 python app.py
 ```
 
